@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:51:01.452Z",
+  "updated_at": "2026-11-28T20:05:00.540Z",
   "athlete": {
     "id": 128861933,
     "firstname": "Abrar",
@@ -7,29 +7,59 @@
   },
   "totals": {
     "recent_4wk": {
-      "count": 4,
-      "distance": 7931.8,
-      "moving_time": 4932,
-      "elapsed_time": 5255,
-      "elevation_gain": 156.49999999999997,
+      "count": 6,
+      "distance": 8307.6,
+      "moving_time": 9000,
+      "elapsed_time": 9323,
+      "elevation_gain": 156.5,
       "achievement_count": 2
     },
     "ytd": {
-      "count": 10,
-      "distance": 40196,
-      "moving_time": 16254,
-      "elapsed_time": 17670,
+      "count": 12,
+      "distance": 40572,
+      "moving_time": 20322,
+      "elapsed_time": 21738,
       "elevation_gain": 307.2
     },
     "all_time": {
-      "count": 22,
-      "distance": 93004.09999999999,
-      "moving_time": 36075,
-      "elapsed_time": 37745,
+      "count": 24,
+      "distance": 93379.9,
+      "moving_time": 40143,
+      "elapsed_time": 41813,
       "elevation_gain": 350.2999999999999
     }
   },
   "recent_activities": [
+    {
+      "id": 21151445552,
+      "name": "Afternoon Walk",
+      "type": "Walk",
+      "date": "2026-11-28T14:56:00Z",
+      "distance_m": 0,
+      "moving_time_s": 959,
+      "elevation_m": 0,
+      "avg_speed_mps": 0
+    },
+    {
+      "id": 21150859081,
+      "name": "Afternoon Run",
+      "type": "Run",
+      "date": "2026-11-28T14:33:08Z",
+      "distance_m": 375.8,
+      "moving_time_s": 148,
+      "elevation_m": 0,
+      "avg_speed_mps": 2.539
+    },
+    {
+      "id": 21150760285,
+      "name": "Afternoon Run",
+      "type": "Run",
+      "date": "2026-11-28T13:24:38Z",
+      "distance_m": 0,
+      "moving_time_s": 3920,
+      "elevation_m": 0,
+      "avg_speed_mps": 0
+    },
     {
       "id": 21121017463,
       "name": "Evening Weight Training",
@@ -57,36 +87,6 @@
       "date": "2026-11-25T13:48:00Z",
       "distance_m": 0,
       "moving_time_s": 1079,
-      "elevation_m": 0,
-      "avg_speed_mps": 0
-    },
-    {
-      "id": 21115795722,
-      "name": "Morning Weight Training",
-      "type": "WeightTraining",
-      "date": "2026-11-25T09:52:00Z",
-      "distance_m": 0,
-      "moving_time_s": 2999,
-      "elevation_m": 0,
-      "avg_speed_mps": 0
-    },
-    {
-      "id": 21127649688,
-      "name": "Morning Weight Training",
-      "type": "WeightTraining",
-      "date": "2026-11-25T09:51:02Z",
-      "distance_m": 0,
-      "moving_time_s": 1611,
-      "elevation_m": 0,
-      "avg_speed_mps": 0
-    },
-    {
-      "id": 21091108751,
-      "name": "Lunch Walk",
-      "type": "Walk",
-      "date": "2026-11-23T11:14:00Z",
-      "distance_m": 0,
-      "moving_time_s": 899,
       "elevation_m": 0,
       "avg_speed_mps": 0
     }
@@ -130,7 +130,7 @@
     },
     {
       "week_start": "2026-11-23",
-      "distance_m": 0
+      "distance_m": 375.8
     }
   ]
 }
