@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:32:48.360Z",
+  "updated_at": "2026-11-30T08:25:34.937Z",
   "athlete": {
     "id": 128861933,
     "firstname": "Abrar",
@@ -93,10 +93,6 @@
   ],
   "weekly_volume": [
     {
-      "week_start": "2026-09-21",
-      "distance_m": 0
-    },
-    {
       "week_start": "2026-09-28",
       "distance_m": 0
     },
@@ -131,6 +127,10 @@
     {
       "week_start": "2026-11-23",
       "distance_m": 375.8
+    },
+    {
+      "week_start": "2026-11-30",
+      "distance_m": 0
     }
   ]
 }
