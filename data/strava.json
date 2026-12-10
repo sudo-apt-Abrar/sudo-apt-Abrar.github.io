@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:25:10.224Z",
+  "updated_at": "2026-12-10T03:03:51.160Z",
   "athlete": {
     "id": 128861933,
     "firstname": "Abrar",
@@ -30,6 +30,16 @@
     }
   },
   "recent_activities": [
+    {
+      "id": 21285721311,
+      "name": "Afternoon Walk",
+      "type": "Walk",
+      "date": "2026-12-09T17:56:00Z",
+      "distance_m": 0,
+      "moving_time_s": 3179,
+      "elevation_m": 0,
+      "avg_speed_mps": 0
+    },
     {
       "id": 21284065429,
       "name": "Afternoon Walk",
@@ -77,16 +87,6 @@
       "date": "2026-12-07T12:16:00Z",
       "distance_m": 0,
       "moving_time_s": 1079,
-      "elevation_m": 0,
-      "avg_speed_mps": 0
-    },
-    {
-      "id": 21236595396,
-      "name": "Afternoon Workout",
-      "type": "Workout",
-      "date": "2026-12-05T16:10:00Z",
-      "distance_m": 0,
-      "moving_time_s": 3659,
       "elevation_m": 0,
       "avg_speed_mps": 0
     }
