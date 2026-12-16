@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:35:29.353Z",
+  "updated_at": "2026-12-16T21:04:55.534Z",
   "athlete": {
     "id": 128861933,
     "firstname": "Abrar",
@@ -7,11 +7,11 @@
   },
   "totals": {
     "recent_4wk": {
-      "count": 6,
-      "distance": 8307.6,
-      "moving_time": 9000,
-      "elapsed_time": 9323,
-      "elevation_gain": 156.5,
+      "count": 2,
+      "distance": 375.8,
+      "moving_time": 4068,
+      "elapsed_time": 4068,
+      "elevation_gain": 0,
       "achievement_count": 2
     },
     "ytd": {
