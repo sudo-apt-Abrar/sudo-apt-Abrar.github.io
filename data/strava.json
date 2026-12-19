@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:14:46.660Z",
+  "updated_at": "2026-12-19T12:10:55.831Z",
   "athlete": {
     "id": 128861933,
     "firstname": "Abrar",
@@ -30,6 +30,26 @@
     }
   },
   "recent_activities": [
+    {
+      "id": 21395988882,
+      "name": "Lunch Walk",
+      "type": "Walk",
+      "date": "2026-12-19T12:32:00Z",
+      "distance_m": 0,
+      "moving_time_s": 6599,
+      "elevation_m": 0,
+      "avg_speed_mps": 0
+    },
+    {
+      "id": 21396221056,
+      "name": "Morning Hike",
+      "type": "Hike",
+      "date": "2026-12-19T09:43:42Z",
+      "distance_m": 8841.4,
+      "moving_time_s": 9610,
+      "elevation_m": 437.6,
+      "avg_speed_mps": 0.92
+    },
     {
       "id": 21393740457,
       "name": "Morning Walk",
@@ -67,26 +87,6 @@
       "date": "2026-12-17T20:42:00Z",
       "distance_m": 0,
       "moving_time_s": 1619,
-      "elevation_m": 0,
-      "avg_speed_mps": 0
-    },
-    {
-      "id": 21377279904,
-      "name": "Afternoon Walk",
-      "type": "Walk",
-      "date": "2026-12-17T17:23:00Z",
-      "distance_m": 0,
-      "moving_time_s": 4019,
-      "elevation_m": 0,
-      "avg_speed_mps": 0
-    },
-    {
-      "id": 21375707804,
-      "name": "Afternoon Walk",
-      "type": "Walk",
-      "date": "2026-12-17T15:35:00Z",
-      "distance_m": 0,
-      "moving_time_s": 1499,
       "elevation_m": 0,
       "avg_speed_mps": 0
     }
@@ -130,7 +130,7 @@
     },
     {
       "week_start": "2026-12-14",
-      "distance_m": 0
+      "distance_m": 8841.4
     }
   ]
 }
