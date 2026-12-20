@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:19:31.923Z",
+  "updated_at": "2026-12-20T21:37:51.455Z",
   "athlete": {
     "id": 128861933,
     "firstname": "Abrar",
@@ -30,6 +30,16 @@
     }
   },
   "recent_activities": [
+    {
+      "id": 21414506224,
+      "name": "Night Football (Soccer)",
+      "type": "Soccer",
+      "date": "2026-12-21T01:15:00Z",
+      "distance_m": 0,
+      "moving_time_s": 2339,
+      "elevation_m": 0,
+      "avg_speed_mps": 0
+    },
     {
       "id": 21408225559,
       "name": "Afternoon Walk",
@@ -77,16 +87,6 @@
       "date": "2026-12-18T15:19:00Z",
       "distance_m": 0,
       "moving_time_s": 5579,
-      "elevation_m": 0,
-      "avg_speed_mps": 0
-    },
-    {
-      "id": 21381216857,
-      "name": "Night Workout",
-      "type": "Workout",
-      "date": "2026-12-17T23:04:00Z",
-      "distance_m": 0,
-      "moving_time_s": 8399,
       "elevation_m": 0,
       "avg_speed_mps": 0
     }
